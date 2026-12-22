@@ -1,0 +1,20 @@
+{
+ "name": "مود الدراسة والخريطة الذهنية",
+ "short_name": "مود الدراسة",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "dir": "rtl",
+ "lang": "ar",
+ "background_color": "#ffffff",
+ "theme_color": "#4361ee",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any maskable"
+  }
+ ],
+ "description": "مؤقّت بومودورو بإعدادات وتنبيهات وإحصائيات، ومولّد خرائط ذهنية بحفظ وتصدير — يشتغل من غير نت."
+}
